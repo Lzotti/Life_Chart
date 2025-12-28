@@ -1,14 +1,12 @@
 # Life Chart 📈
 
-**Life Chart** è un esperimento sociale in tempo reale.
-L'applicazione visualizza un grafico sinusoidale condiviso dove ogni utente è rappresentato da un punto.
-- La posizione verticale (Y) è calcolata matematicamente.
-- La posizione orizzontale (X) è controllata dall'utente.
-- Tutti i movimenti sono sincronizzati in tempo reale con tutti gli altri utenti connessi.
+**Life Chart** a.k.a the relationship chart
+
+qua mi sa che dobbiamo scriverci un po' di cazzate, ma facendole sembrare serie e ben ragionate
 
 ---
 
-## 🛠 Tech Stack (Per chi viene da C++/Python)
+## 🛠 Tech Stack 
 
 Se non avete mai usato Flutter, ecco una mappa rapida per orientarvi:
 
@@ -43,6 +41,8 @@ cd life_chart
 # Scarica tutte le librerie dal pubspec.yaml (come pip install)
 flutter pub get
 
+'''
+
 ### 3. Configurazione Database (IMPORTANTE ⚠️)
 Il file con le chiavi segrete per collegarsi al database **NON è incluso** su GitHub per sicurezza.
 Senza questo file, l'app crasherà all'avvio.
@@ -56,7 +56,7 @@ Collegate il telefono (con Debug USB attivo) o avviate un emulatore.
 
 ```bash
 flutter run
-
+'''
 ---
 
 ## 📦 Generare l'APK (Release)
@@ -66,6 +66,7 @@ Se volete creare il file installabile da inviare su WhatsApp:
 2. Lanciate il comando di build ottimizzato:
    ```bash
    flutter build apk --split-per-abi --release
+   '''
 
 Il file si troverà in build/app/outputs/flutter-apk/ e sarà probabilmente app-arm64-v8a-release.apk
 
