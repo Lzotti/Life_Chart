@@ -41,7 +41,7 @@ cd life_chart
 # Scarica tutte le librerie dal pubspec.yaml (come pip install)
 flutter pub get
 
-'''
+```
 
 ### 3. Configurazione Database (IMPORTANTE ⚠️)
 Il file con le chiavi segrete per collegarsi al database **NON è incluso** su GitHub per sicurezza.
@@ -56,7 +56,7 @@ Collegate il telefono (con Debug USB attivo) o avviate un emulatore.
 
 ```bash
 flutter run
-'''
+```
 ---
 
 ## 📦 Generare l'APK (Release)
@@ -66,7 +66,7 @@ Se volete creare il file installabile da inviare su WhatsApp:
 2. Lanciate il comando di build ottimizzato:
    ```bash
    flutter build apk --split-per-abi --release
-   '''
+    ```
 
 Il file si troverà in build/app/outputs/flutter-apk/ e sarà probabilmente app-arm64-v8a-release.apk
 
